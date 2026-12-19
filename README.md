@@ -14,7 +14,7 @@ Building retail process apps with Base44 and Gemini AI under **Hayagreeva SAP Re
 
 ## Keywords
 
-SAP S/4HANA, SAP Retail, SAP RISE, article master, master data management, UAE e-invoicing, tax compliance, retail analytics, retail operations, grocery ordering, Base44, Gemini AI, React, TypeScript, Dubai, UAE
+SAP S/4HANA, SAP Retail, SAP IS-R, SAP RISE, SAP Activate, article master, master data management, MDM, merchandise hierarchy, pricing and promotions, UAE e-invoicing, e-invoicing, ASP, tax compliance, VAT, retail analytics, retail operations, store operations, warehouse operations, grocery ordering, mobile ordering, loyalty, delivery, supply chain, CPI integration, Base44, Gemini AI, React, TypeScript, Dubai, UAE, GCC retail
 
 ## Connect
 
